@@ -23,7 +23,7 @@ Files, apps and know-how for a **2016 Dacia Duster** (mk1 phase 2, 1.5 dCi) and 
 - Intelligence report: [`headunit/docs/HEADUNIT-INTEL.md`](headunit/docs/HEADUNIT-INTEL.md)
 - Connect & install: [`headunit/START-HERE.md`](headunit/START-HERE.md)
 - Reverse camera: [`headunit/docs/FIX-REVERSE.md`](headunit/docs/FIX-REVERSE.md) · to-do / exploration plan: [`headunit/TODO.md`](headunit/TODO.md)
-- Android Auto one-tap start from the phone: [`headunit/docs/ANDROID-AUTO-PHONE-SHORTCUT.md`](headunit/docs/ANDROID-AUTO-PHONE-SHORTCUT.md)
+- Phone to head unit (all Android phones and iPhones): [`headunit/docs/ANDROID-AUTO-PHONE-SHORTCUT.md`](headunit/docs/ANDROID-AUTO-PHONE-SHORTCUT.md)
 
 ## Car mods
 - Morocco-optimised mods guide (diesel 1.5 dCi, 4x2): [`car/mods-duster.md`](car/mods-duster.md)
