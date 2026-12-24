@@ -87,6 +87,46 @@ LED is fine for **fog, reverse, number plate and interior** bulbs.
 Triangle, extinguisher, first-aid kit, tyre gauge, 12 V compressor, tow strap (rated brand), 5–10 L water,
 full-size spare checked. Jump starter: known brand, and **not left in the car in summer**.
 
+### 1.7 OBD2 → USB adapter (diagnostics on the laptop)
+Reads fault codes and live data (rail pressure, injector corrections, EGR, glow plugs) before paying a garage, and with
+the right software shows the Renault-specific modules (UCH, cluster, ABS). Useful with §1.2.
+
+**⭐ Buy: an original OBDLink EX (USB).** DDT4All, the free Renault/Dacia tool, lists it as tested and confirmed.
+
+| Shop (seen 24 Dec 2026) | Price | What the shop states | Verdict |
+|---|---|---|---|
+| [**DiagTools**](https://diagtools.ma/product/obdlink-ex-original/) | 1 500 MAD | "Original", **12-month warranty**, cash on delivery, in stock | ⭐ **First choice** — only one with a written warranty |
+| [AutoZen](https://autozen.ma/shop/obd-link-ex-renolink/) | **1 450 MAD** | "Original", RenoLink 2.11 activation, cash on delivery, in stock | Cheapest — ask for warranty terms in writing |
+| [Scanvara](https://scanvara.ma/product/obdlink-ex) | 1 600 MAD | "Original", RenoLink 2.11 licence, free shipping, in stock | Dearest, no warranty shown |
+
+"Original" is each seller's own claim. The maker sells it for about 70 USD in the US, so a local price near 1 500 MAD is
+high: insist on a genuine unit. RenoLink is optional; if you want it, ask for proof that the licence is legitimate.
+
+**❌ Do not buy these for this car**
+
+| Item | Price | Why not |
+|---|---|---|
+| [MPPS V13.02](https://a2itronic.ma/product/mpps-v1302-interface-vag-obdii-obd2-usb-cable-ecu-flasher-vw-audi-bmw-citroen-2/) (A2itronic) | 290 MAD | ECU **flasher**, not a diagnostic tool: it rewrites the engine map. Sold for VW/Audi/BMW/Citroën, Windows XP–7. A failed write can kill the ECU |
+| [Mini VCI J2534](https://diagstore.ma/mini-vci-16-pin-obd2-usb-j2534-diagnostic-cable-pour-toyota/) (DiagStore) | 499 MAD | Made for **Toyota/Lexus** (Techstream). Not on DDT4All's adapter list |
+
+**Alternatives:** Vlinker FS USB, which DDT4All also recommends (no Moroccan price checked). A cheap ELM327 clone is
+enough for reading basic codes; never use one to write settings.
+
+**Before paying, ask the seller** for the **serial number**, a photo of the real unit and box, and the warranty and return
+terms in writing.
+- **Known fault:** some EX units (hardware **Rev 2.7.1, made after June 2026, serial above 223230440700**) lose the connection
+  on computers whose USB port runs above 5.10 V. No final fix yet; prefer an older serial. Details:
+  [OBDLink notice](https://www.obdlink.com/support/ex/obdlink-ex-can-error-7-2-1/).
+- Forum users also report trouble on **USB 3 ports, some HP laptops included**: try a USB 2 port or a USB 2.0 hub.
+- Test it on your own laptop on day one, while a return is still possible.
+
+**First use**
+1. Laptop on battery, ignition on, plug in the adapter. On Linux it should appear as `/dev/ttyUSB0` *(check)*;
+   run `sudo usermod -a -G dialout $USER`, then log out and in.
+2. Use [DDT4All](https://github.com/cedricp/ddt4all) with **Expert mode off**. Read only; save the fault codes and ECU part numbers.
+3. Write a setting only later: original value saved first, one change at a time, battery charger connected.
+   Never touch airbag, ABS or immobiliser settings.
+
 ---
 
 ## 2. Heat
@@ -231,7 +271,7 @@ Never buy seat frames, rails or belt parts on Temu.
   snow socks, cosmetics.
 - ⚠️ **Careful:** H4 headlight LED, dashcams (known brands only), compressors / jump starters (inflated specs).
 - ❌ **Never:** tyres, brakes, suspension, timing belt kits, filters, tow bars, roof bars for real loads, recovery
-  straps/hooks, non-Duster-specific skid plates.
+  straps/hooks, non-Duster-specific skid plates, OBD2 adapters used to write settings (§1.7).
 
 Search tip: add **"Dacia Duster 2010–2017"** / "Duster I" and check photos/reviews from real Duster owners.
 Imports to Morocco may incur **customs duties** — check the final price.
@@ -250,3 +290,4 @@ Imports to Morocco may incur **customs duties** — check the final price.
 8. H4 halogen upgrade + headlight lens polish
 9. Mats, mud flaps, armrest, interior LED
 10. Piste kit (boards, shovel, water) if going south
+11. OBDLink EX USB adapter (§1.7) — move it up if a warning light comes on
