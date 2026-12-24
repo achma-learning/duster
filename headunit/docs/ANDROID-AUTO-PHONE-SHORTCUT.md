@@ -10,8 +10,9 @@ Headunit Server mode) already works, see `HEADUNIT-INTEL.md` §5.
 - Phone hotspot on **2.4 GHz**.
 - **Never probe port 5277** before connecting (Android Auto treats it as a car and hangs).
 
-## Phone: Redmi Note 12 Pro+ (Android 12, upgradable to Android 14 / HyperOS)
-Use Option A. Updating the phone is not needed for this shortcut.
+## Phone: Redmi Note 12 Pro+ (Android 14, HyperOS, latest update)
+Use Option A (not rooted). Install MacroDroid from the Play Store: Android 13+ can block the accessibility service of sideloaded apps.
+If the hotspot action fails, turn the hotspot on by hand first and get the rest of the macro working.
 
 For MacroDroid, in its app info page:
 - Autostart: on
