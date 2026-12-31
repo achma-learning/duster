@@ -10,7 +10,7 @@ Shopping assumption: **Temu** for cheap, non-safety accessories; local shops for
 > ### ⭐ Best value / ROI — spend here first
 > 1. **Maintenance** (§1.1–1.2): timing belt, fluids, filters, battery, diesel fuel filter. Cheapest way to avoid a
 >    ruined engine or a breakdown in the middle of nowhere.
-> 2. **Michelin Primacy 4+** (default choice, §1.3) **+ wheel alignment** at fitting: safer braking, less noise,
+> 2. **Michelin Primacy 5** (default choice, §1.3) **+ wheel alignment** at fitting: safer braking, less noise,
 >    even tyre wear, lower fuel use.
 > 3. **A good head unit — only if the car doesn't already have one** (§7.1): navigation, CarPlay/Android Auto, reverse
 >    camera. *This car already has one* — see [`../headunit/`](../headunit/).
@@ -25,7 +25,8 @@ Shopping assumption: **Temu** for cheap, non-safety accessories; local shops for
 |---|---|
 | Headlights = **H4 halogen in reflector** housing | Cheap LED H4 = glare + not homologated |
 | Fog lights = **H11 or H16** *(check: read the bulb base)* | LED fog bulbs are fine |
-| Tyre size **215/65 R16** *(check door sticker)* | Michelin choices below |
+| Tyre size **215/65 R16 98H** (read on the sidewall) | Michelin choices in §1.3 |
+| Rim **6.5J x 16 ET50**, 5 x 114.3, bore 66.1 mm, bolts M12 x 1.5 *(check: online fitment data)* | Only matters if you change the rims |
 | Low plastic sump guard, ~200 mm clearance | Metal skid plate is essential on pistes |
 | **4x2** | Gravel/pistes fine with good tyres + guard; **avoid soft sand** |
 | **Diesel** 1.5 dCi K9K, turbo | Timing belt critical; fuel filter, glow plugs, EGR/DPF *(check if DPF fitted)*, turbo care — see §1.2 |
@@ -62,10 +63,30 @@ Shopping assumption: **Temu** for cheap, non-safety accessories; local shops for
 
 | Use | Model |
 |---|---|
-| **⭐ Default — city + highway, heat** | **Michelin Primacy 4+** — heat-stable, quiet, good wet braking, long life |
+| **⭐ Default — city + occasional highway** | **Michelin Primacy 5**, `215/65 R16 102H XL` — long life, good wet braking; dry braking is average |
+| Clearly cheaper than the 5, recent DOT | **Michelin Primacy 4+** (previous model) *(check: sold in this size?)* |
 | Frequent Atlas winter / lots of rain | **Michelin CrossClimate 2 (SUV)** — 3PMSF snow mark |
 | Lots of pistes | **BFGoodrich All-Terrain KO2/KO3** (Michelin group) or **Michelin LTX Force** if available |
 
+**Reading the size:** 215 = width in mm · 65 = sidewall height, 65 % of the width (~140 mm) · R16 = radial, 16-inch rim ·
+98 = max load 750 kg per tyre · H = max 210 km/h.
+
+**Which index to accept:** 98H is an exact match. **102H XL** (850 kg) and **102V XL** (850 kg, 240 km/h) are fine: same
+size, higher limits. Avoid 98T (190 km/h), which is below the current tyres.
+
+**Prices in Morocco** (Primacy 5, per tyre, online listings seen 2026-12-31 — confirm price and whether fitting is included):
+
+| Shop | Version | Price |
+|---|---|---|
+| [pneu.ma](https://www.pneu.ma/pneu-michelin-primacy-5-215-65-r16-102-h-xl.html) | 102H XL | 1 450 DH, or 1 350 DH each for two (another page of the site shows 1 540 DH) |
+| [pneupro.ma](https://pneupro.ma/produit/pneu-michelin-215-65-r16-102h/) | 102H | 1 450 DH |
+| [casapneu.ma](https://casapneu.ma/pneus/pneu-michelin-primacy-5-215-65-r16-102h-xl/) | 102H XL | 1 480 DH |
+
+**Why the 5 over the 4+:** Michelin claims +18 % mileage ([Michelin](https://www.michelin.co.uk/classic/tyres/michelin-primacy-5)).
+ADAC projected ~56 000 km, in another size ([Tyre Reviews](https://www.tyrereviews.com/Compare/Ventus-Prime-4-VS-Primacy-5.htm)).
+
+- **Pressure:** follow the driver's door sticker, also with XL tyres (online tables say about 2.0 bar cold *(check)*).
+- **Buying only two:** same model on both sides of one axle, ideally the **rear** (losing rear grip in the wet = spin).
 - **DOT date < 1–2 years** (heat ages stored stock), load/speed index ≥ door sticker.
 - Check pressure **cold, in the morning**.
 - **Alignment (parallélisme) every time you fit tyres** — and after hitting a big pothole or if the wheel pulls.
@@ -300,7 +321,7 @@ Imports to Morocco may incur **customs duties** — check the final price.
 ## Priority order
 
 1. ⭐ **Maintenance**: timing belt, coolant, AC, filters, diesel fuel filter, quality battery
-2. ⭐ **Michelin Primacy 4+** (default) **+ alignment**
+2. ⭐ **Michelin Primacy 5** (default) **+ alignment**
 3. ⭐ **Good head unit** — only if the car has none (this one has)
 4. Metal sump guard
 5. Sun shade, breathable seat covers, legal ceramic tint
