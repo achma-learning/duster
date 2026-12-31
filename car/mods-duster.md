@@ -137,7 +137,7 @@ is built around Renault/Dacia modules, and its vehicle list names this model: pi
 | Adapter | An **ELM327** works (USB preferred, Bluetooth can drop out). Clones: read only, try 9600–38400 baud. Best: OBDLink EX (§1.7) |
 | Modules listed | Engine (ECM), body (UCH), cluster (TDB), ABS, airbag; what answers depends on the car's equipment |
 | ECU database | Not found in the source code; check whether the [release installer](https://github.com/cedricp/ddt4all/releases) includes it *(check)* |
-| Safety | **Expert mode off = read only.** First-use steps and the "never touch" list are in §1.7 |
+| Safety | **Keep Expert mode off**: the authors say this mode is meant to be harmless. First-use steps and the "never touch" list are in §1.7 |
 
 **What it cannot tell you:** the state of the **gearbox oil** (manual box, no sensor) or the wear of the **timing belt**.
 With no invoice, treat both as never done.
