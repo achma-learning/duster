@@ -127,6 +127,25 @@ terms in writing.
 3. Write a setting only later: original value saved first, one change at a time, battery charger connected.
    Never touch airbag, ABS or immobiliser settings.
 
+### 1.8 Idea: DDT4All + ELM327, the software that fits this car
+Generic OBD2 apps mostly read the engine. [**DDT4All**](https://github.com/cedricp/ddt4all) (free, GPL-3, Windows/Linux/macOS)
+is built around Renault/Dacia modules, and its vehicle list names this model: pick **`[X79PH2] Dacia Duster Ph2`**
+(or `[X79] Dacia Duster` if modules are not recognised).
+
+| Question | Answer |
+|---|---|
+| Adapter | An **ELM327** works (USB preferred, Bluetooth can drop out). Clones: read only, try 9600–38400 baud. Best: OBDLink EX (§1.7) |
+| Modules listed | Engine (ECM), body (UCH), cluster (TDB), ABS, airbag; what answers depends on the car's equipment |
+| ECU database | Not found in the source code; check whether the [release installer](https://github.com/cedricp/ddt4all/releases) includes it *(check)* |
+| Safety | **Keep Expert mode off**: the authors say this mode is meant to be harmless. First-use steps and the "never touch" list are in §1.7 |
+
+**What it cannot tell you:** the state of the **gearbox oil** (manual box, no sensor) or the wear of the **timing belt**.
+With no invoice, treat both as never done.
+
+**To try later:** log engine rpm and road speed over OBD2 with a small Python script (an AI coding agent can write it).
+In a fixed gear, with the clutch pedal released, rpm ÷ speed should stay constant; if rpm climbs without the speed
+following, suspect a **slipping clutch**. Record while driving, analyse once parked.
+
 ---
 
 ## 2. Heat
