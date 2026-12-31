@@ -72,15 +72,19 @@ Shopping assumption: **Temu** for cheap, non-safety accessories; local shops for
 98 = max load 750 kg per tyre · H = max 210 km/h.
 
 **Which index to accept:** 98H is an exact match. **102H XL** (850 kg) and **102V XL** (850 kg, 240 km/h) are fine: same
-size, higher limits. Avoid 98T (190 km/h), which is below the current tyres.
+size, higher limits. **98T** (190 km/h) is also valid: it is Michelin's own by-vehicle default for the 2016 1.5 dCi 90.
+Prefer H to match the current tyres.
 
-**Prices in Morocco** (Primacy 5, per tyre, online listings seen 2026-12-31 — confirm price and whether fitting is included):
+**Prices in Morocco** (Primacy 5, per tyre, online listings checked 2026-12-31 — confirm before buying, and ask for the DOT date):
 
-| Shop | Version | Price |
-|---|---|---|
-| [pneu.ma](https://www.pneu.ma/pneu-michelin-primacy-5-215-65-r16-102-h-xl.html) | 102H XL | 1 450 DH, or 1 350 DH each for two (another page of the site shows 1 540 DH) |
-| [pneupro.ma](https://pneupro.ma/produit/pneu-michelin-215-65-r16-102h/) | 102H | 1 450 DH |
-| [casapneu.ma](https://casapneu.ma/pneus/pneu-michelin-primacy-5-215-65-r16-102h-xl/) | 102H XL | 1 480 DH |
+| Shop | Version | Price | Fitting / delivery |
+|---|---|---|---|
+| [pneu.ma](https://www.pneu.ma/pneu-michelin-primacy-5-215-65-r16-102-h-xl.html) | 102H XL | 1 540 DH; buying two: 1 350 DH each *(check: page wording is ambiguous)* | Fitting extra; delivery from 30 DH per tyre |
+| [pneupro.ma](https://pneupro.ma/produit/pneu-michelin-215-65-r16-102h/) | 102H | 1 400 DH (4 left) | Free delivery; fitting not stated |
+| [casapneu.ma](https://casapneu.ma/pneus/pneu-michelin-primacy-5-215-65-r16-102h-xl/) | 102H XL | 1 475 DH | Fitting 30 DH per tyre |
+
+**Older advice:** the August 2026 reports in [`carlytics/`](carlytics/) (§13b) put the CrossClimate 2 first, for its snow
+rating. This section replaces that for city + occasional highway; the CrossClimate 2 stays the pick for Atlas winters.
 
 **Why the 5 over the 4+:** Michelin claims +18 % mileage ([Michelin](https://www.michelin.co.uk/classic/tyres/michelin-primacy-5)).
 ADAC projected ~56 000 km, in another size ([Tyre Reviews](https://www.tyrereviews.com/Compare/Ventus-Prime-4-VS-Primacy-5.htm)).
